@@ -1,0 +1,55 @@
+:host {
+  display: inline-flex;
+  position: relative;
+  z-index: 1;
+  flex: none;
+  align-self: center;
+  vertical-align: middle;
+  margin-inline-end: 2px;
+  pointer-events: auto;
+}
+button {
+  all: unset;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--color-neutral-content, currentColor);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+button:hover, button:focus-visible {
+  background: var(--color-neutral-background-hover, color-mix(in srgb, currentColor 10%, transparent));
+}
+button:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+button[data-state=busy] { cursor: progress; color: var(--color-reddit, #e34b13); }
+button[data-state=busy] svg { animation: spin 850ms linear infinite; }
+button[data-state=done] { color: var(--color-success-content, #179655); }
+button[data-state=warning] { color: #dc8818; }
+button[data-state=error] { color: var(--color-danger-content, #df342a); }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  button[data-state=busy] svg { animation: none; }
+}
+progress {
+  position: absolute;
+  appearance: none;
+  bottom: 0;
+  left: 3px;
+  width: 26px;
+  height: 3px;
+  border: none;
+  border-radius: 3px;
+  background: color-mix(in srgb, currentColor 18%, transparent);
+}
+progress::-moz-progress-bar { background: #ff571f; border-radius: inherit; }

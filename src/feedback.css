@@ -1,0 +1,60 @@
+:host {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  gap: 8px;
+  width: min(300px, 90vw);
+  pointer-events: none;
+  font: 14px/1.4 system-ui, sans-serif;
+  color: #fff;
+}
+div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  padding: 13px 16px;
+  background: #202428;
+  border: 1px solid #ffffff18;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px #0003;
+}
+strong { font-weight: 600; }
+span { font-variant-numeric: tabular-nums; color: #ff956c; }
+small {
+  grid-column: 1 / -1;
+  margin-top: 2px;
+  color: #c5cbd0;
+  font-size: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+small:empty { display: none; }
+progress {
+  grid-column: 1 / -1;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #ffffff26;
+}
+progress::-moz-progress-bar { background: #ff7040; border-radius: inherit; }
+progress:indeterminate {
+  background: linear-gradient(#ff7040, #ff7040) left / 35% 100% no-repeat #ffffff26;
+  animation: slide 900ms ease-in-out infinite alternate;
+}
+progress:indeterminate::-moz-progress-bar { background: transparent; }
+@keyframes slide { to { background-position: right; } }
+@media (prefers-reduced-motion: reduce) {
+  progress:indeterminate { animation: none; }
+}
+[data-state=done] strong::before { content: '✓ '; color: #63e0ab; }
+[data-state=warning] strong { color: #ffc474; }
+[data-state=error] strong { color: #ffa299; }
