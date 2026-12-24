@@ -1,0 +1,8 @@
+{
+  "name": "reddit-video-downloader-demo",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
