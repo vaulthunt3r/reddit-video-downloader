@@ -2,7 +2,9 @@
 
 **Один клик — один MP4 со звуком.** Нажмите стрелку рядом с троеточием у видеопоста. Ссылку копировать не нужно, ролик можно даже не запускать.
 
-**[Скачать подписанный Mozilla XPI · 1.1.0](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-v1.1.0-signed.xpi)** · [Демонстрация за 14 секунд](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-ru.mp4) · [English](README.md)
+**[Скачать подписанный Mozilla XPI · 1.1.0](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-v1.1.0-signed.xpi)** · [Скачать ролик в MP4](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-ru.mp4) · [English](README.md)
+
+https://github.com/user-attachments/assets/0113a803-8939-4616-997a-2991c95dafb0
 
 ## Как установить
 

@@ -4,9 +4,9 @@
 
 **[Download the Mozilla-signed XPI · v1.1.0](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-v1.1.0-signed.xpi)** · [Release notes](https://github.com/vaulthunt3r/reddit-video-downloader/releases/tag/v1.1.0) · [Русская инструкция](README.ru.md)
 
-[![An animated walkthrough showing the download arrow, progress and saved MP4](docs/media/demo.gif)](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-en.mp4)
+https://github.com/user-attachments/assets/0ffa577d-53ec-4376-8db9-477816087980
 
-**14-second illustrated demo** · [English MP4](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-en.mp4) · [Видео на русском](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-ru.mp4)
+**14-second illustrated demo** · [Download MP4](https://github.com/vaulthunt3r/reddit-video-downloader/releases/download/v1.1.0/Reddit-Video-Downloader-en.mp4) · [Animated preview](docs/media/demo.gif) · [Видео на русском](README.ru.md)
 
 ## Try it
 
