@@ -1,0 +1,16 @@
+Reddit Video Downloader {{version}} for Firefox desktop
+
+The extension adds a download arrow next to the top overflow menu on Reddit video posts. Open a public Reddit-hosted video in the modern desktop interface, for example from https://www.reddit.com/r/funnyvideos/ in Card view. Click the arrow labelled “Скачать видео”. A progress indicator appears, then “Видео сохранено” after Firefox confirms the download. The resulting MP4 is in Firefox Downloads. The sidebar and Recent Posts are excluded. The extension has no account or paid service.
+
+The content script reads the selected post and player metadata locally. Only a user click starts requests for the selected media. The background script requests media files and DASH manifests from the Reddit hosts in the manifest. If necessary it requests public post metadata from www.reddit.com using the post ID. Requests omit cookies and the referrer. The title is used locally for the status notice and filename. No telemetry, external conversion service or remote scripts are used.
+
+The downloads permission saves a local Blob and monitors completion. Audio and video are combined locally without re-encoding. The bundled library is Mediabunny {{mediaVersion}} (MPL-2.0).
+https://www.npmjs.com/package/mediabunny/v/{{mediaVersion}}
+https://registry.npmjs.org/mediabunny/-/mediabunny-{{mediaVersion}}.tgz
+
+Source and build instructions are in {{sourceName}}. From the extracted root with Node.js 24.19.0 and npm 12.0.2, run
+
+npm ci --include=dev --include=optional --ignore-scripts --no-audit --no-fund
+npm run build
+
+Compare dist/firefox/ with the uploaded XPI. No external program is required to download or combine media at runtime.
